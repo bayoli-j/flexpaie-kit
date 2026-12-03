@@ -14,8 +14,8 @@ let package = Package(
    targets: [
       .binaryTarget(
          name: "FlexPaieKit",
-         url: "https://github.com/bayoli-j/flexpaie-kit/releases/download/1.6.6/FlexPaieKit.xcframework.zip",
-         checksum:"229b5d61cc0b88fdd08ba20c3cd7a4aec8b435f06db2bd8df7b0042df68ce210"
+         url: "https://github.com/bayoli-j/flexpaie-kit/releases/download/1.6.7/FlexPaieKit.xcframework.zip",
+         checksum:"6c60a0d64d56663b6088f882ac1fa050a59ceb082d98e75e2516caf53426412a"
       )
    ]
 )
